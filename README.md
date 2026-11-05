@@ -1,0 +1,29 @@
+# Altamira Brasil
+
+Primeira versão institucional para importadoras e tradings. Identidade: azul-ardósia #303F4A, calcário #F0EDE5 e apoio #91A0A6, fonte Manrope. O foco em saúde/farma e o posicionamento anterior para investimentos foram retirados por instrução explícita do cliente.
+
+## Conteúdo e referências
+
+- Briefing: diagnóstico Altamira/HAYA, especialmente página 11, adaptado ao mercado de importadoras/tradings. HAYA não é apresentada como cliente, e propostas do estudo não são tratadas como implantação comprovada.
+- Maravi (https://maravi.com.br/ e https://maravi.com.br/bluedeck/): abertura visual em movimento, navegação simples, produtos modulares, chamada direta para conversa. Observação em navegador em 6 de novembro de 2026. Sem copiar marca, textos, código ou mídia.
+- Aura / Vectorline (https://www.aura.build/templates/vectorline-saas): referência de composição de produto, tipografia, demonstração em movimento e estruturas conectadas. Implementação própria; template não adquirido nem importado.
+
+## Interações
+
+- Navegação responsiva; quatro módulos de solução com exemplos ilustrativos; conferência documental interativa; perguntas frequentes.
+- Mapeamento inicial executado somente no navegador, com resumo exportável. Nenhum dado enviado ou guardado em servidor.
+- Contato comercial deliberadamente adiado pelo cliente; não há destinatário fictício, agendamento nem simulação de formulário enviado.
+- Movimento com botão de pausa e respeito a prefers-reduced-motion.
+
+## Operação
+
+Site estático sem dependências de build. Servir `dist/` por HTTP.
+Manifesto de hospedagem em `.openai/hosting.json`. Preservar a identidade do Site nas próximas versões. Site criado privado para revisão.
+
+## Ativos
+
+A fotografia de porto foi criada por image_gen; o prompt consta em `DIRECAO-CRIACAO.txt`. O lettering é exibido a partir da imagem de identidade aprovada, em recorte visual por CSS, preservando seu desenho. Na próxima etapa da identidade, substituir por arquivo transparente/vetorial de produção quando aprovado.
+
+## Pendências comerciais
+
+Definir canal oficial de atendimento, domínio e informações institucionais verificadas. Confirmar o escopo comercial de cada módulo e o conteúdo final antes de alterar o acesso do Site para público.
