@@ -221,3 +221,4 @@ dialog p:last-child{margin-bottom:0}
   .portrait,.founders .portrait{aspect-ratio:1}
   dialog{padding:36px 24px}
 }
+.arrow-icon{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.4}
