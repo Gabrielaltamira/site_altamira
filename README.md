@@ -17,8 +17,13 @@ Primeira versão institucional para importadoras e tradings. Identidade: azul-ar
 
 ## Operação
 
-Site estático sem dependências de build. Servir `dist/` por HTTP.
-Manifesto de hospedagem em `.openai/hosting.json`. Preservar a identidade do Site nas próximas versões. Site criado privado para revisão.
+Site estático sem dependências de build. Servir `dist/` por HTTP. Para testar localmente, executar `python3 -m http.server 8080 --directory dist` e abrir `http://localhost:8080`.
+
+Hospedagem principal: Vercel, com a pasta pública `dist/` definida em `vercel.json`. O repositório GitHub será privado e as alterações da branch `main` serão publicadas pela integração com a Vercel. Domínio escolhido pelo cliente: `altamirabrasil.com`.
+
+O manifesto `.openai/hosting.json` preserva a identidade da primeira prévia no Sites. Ele não contém credenciais e não é enviado à hospedagem da Vercel. Credenciais, arquivos de ambiente e a vinculação local `.vercel/` ficam fora do Git.
+
+Esta primeira versão permanece com `noindex,nofollow` durante a revisão comercial. Remover essa diretiva quando o conteúdo e o canal comercial estiverem aprovados para indexação nos buscadores.
 
 ## Ativos
 
@@ -26,4 +31,4 @@ A fotografia de porto foi criada por image_gen; o prompt consta em `DIRECAO-CRIA
 
 ## Pendências comerciais
 
-Definir canal oficial de atendimento, domínio e informações institucionais verificadas. Confirmar o escopo comercial de cada módulo e o conteúdo final antes de alterar o acesso do Site para público.
+Definir canal oficial de atendimento e informações institucionais verificadas. Confirmar o escopo comercial de cada módulo e o conteúdo final antes da indexação nos buscadores. A publicação pública para apresentação e revisão foi autorizada pelo cliente.
