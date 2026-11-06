@@ -10,14 +10,14 @@ Primeira versão institucional para importadoras e tradings. Identidade: azul-ar
 
 ## Interações
 
-- Navegação responsiva; quatro módulos de solução com exemplos ilustrativos; conferência documental interativa; perguntas frequentes.
-- Mapeamento inicial executado somente no navegador, com resumo exportável. Nenhum dado enviado ou guardado em servidor.
-- Contato comercial deliberadamente adiado pelo cliente; não há destinatário fictício, agendamento nem simulação de formulário enviado.
+- Quatro páginas: Início (`index.html`), Produtos (`produtos.html`), Quem somos (`quem-somos.html`) e Time (`time.html`). Cabeçalho, rodapé e aviso de privacidade são repetidos em cada arquivo.
+- Conversão principal: marcar uma conversa em agenda online. Definir o link na constante `BOOKING_URL` de `dist/app.js`; ela atualiza todos os links `.booking-link`. Enquanto estiver vazia, os botões levam à seção `#agendar`.
+- Simulação de custo no Início, executada somente no navegador. Nenhum dado enviado ou guardado em servidor.
 - Movimento com botão de pausa e respeito a prefers-reduced-motion.
 
 ## Operação
 
-Site estático sem dependências de build. Servir `dist/` por HTTP. Para testar localmente, executar `python3 -m http.server 8080 --directory dist` e abrir `http://localhost:8080`.
+Site estático sem dependências de build. Servir `dist/` por HTTP. Os links usam caminhos sem `.html` (`/produtos`), resolvidos por `cleanUrls` em `vercel.json`. Para testar localmente, executar `npx vercel dev` ou outro servidor que resolva esses caminhos; `python3 -m http.server` abre o Início, mas não os links entre páginas.
 
 Hospedagem principal: Vercel, com a pasta pública `dist/` definida em `vercel.json`. O repositório GitHub é privado e a branch `main` está conectada à publicação automática na Vercel.
 
@@ -35,8 +35,8 @@ Esta primeira versão permanece com `noindex,nofollow` durante a revisão comerc
 
 ## Ativos
 
-A fotografia de porto foi criada por image_gen; o prompt consta em `DIRECAO-CRIACAO.txt`. O lettering é exibido a partir da imagem de identidade aprovada, em recorte visual por CSS, preservando seu desenho. Na próxima etapa da identidade, substituir por arquivo transparente/vetorial de produção quando aprovado.
+Os logos em `dist/assets/brand/` têm fundo transparente e foram traçados a partir da imagem de identidade aprovada. Servem para o site; para impressão ou sinalização em grande formato, redesenhar em vetor de produção. O diagrama da abertura é SVG próprio, baseado nas linhas e nos nós da identidade. As fotos do time entram em `dist/assets/time/`.
 
 ## Pendências comerciais
 
-Definir canal oficial de atendimento e informações institucionais verificadas. Confirmar o escopo comercial de cada módulo e o conteúdo final antes da indexação nos buscadores. A publicação pública para apresentação e revisão foi autorizada pelo cliente.
+Configurar a agenda online e definir informações institucionais verificadas. Confirmar o escopo comercial de cada módulo e o conteúdo final antes da indexação nos buscadores. A publicação pública para apresentação e revisão foi autorizada pelo cliente.
