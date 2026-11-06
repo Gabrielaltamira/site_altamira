@@ -1,5 +1,4 @@
-.vercel/
+.vercel
 .DS_Store
-.env
-.env.*
+.env*
 node_modules/

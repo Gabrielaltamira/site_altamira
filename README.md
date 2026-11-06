@@ -19,7 +19,15 @@ Primeira versão institucional para importadoras e tradings. Identidade: azul-ar
 
 Site estático sem dependências de build. Servir `dist/` por HTTP. Para testar localmente, executar `python3 -m http.server 8080 --directory dist` e abrir `http://localhost:8080`.
 
-Hospedagem principal: Vercel, com a pasta pública `dist/` definida em `vercel.json`. O repositório GitHub será privado e as alterações da branch `main` serão publicadas pela integração com a Vercel. Domínio escolhido pelo cliente: `altamirabrasil.com`.
+Hospedagem principal: Vercel, com a pasta pública `dist/` definida em `vercel.json`. O repositório GitHub é privado e a branch `main` está conectada à publicação automática na Vercel.
+
+- Repositório: https://github.com/GeoDataScy/altamira-brasil
+- Projeto Vercel: https://vercel.com/geodatascys-projects/altamira-brasil
+- Endereço público da Vercel: https://altamira-brasil.vercel.app
+- Domínio principal: https://altamirabrasil.com
+- `www.altamirabrasil.com` redireciona para o domínio principal (308).
+
+O domínio continua registrado e com DNS na GoDaddy. Os apontamentos do site usam os valores recomendados para este projeto pela Vercel: `A @ 216.150.1.1`, `A @ 216.150.16.1` e `CNAME www a1d1db2427939db2.vercel-dns-016.com`. As demais entradas DNS foram preservadas. A situação da propagação deve ser verificada no painel da Vercel.
 
 O manifesto `.openai/hosting.json` preserva a identidade da primeira prévia no Sites. Ele não contém credenciais e não é enviado à hospedagem da Vercel. Credenciais, arquivos de ambiente e a vinculação local `.vercel/` ficam fora do Git.
 
