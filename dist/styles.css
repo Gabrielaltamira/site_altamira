@@ -22,6 +22,7 @@
   --iris-claro:#93A4FF;
   --violeta:#A38BFF;
   --iris-escuro:#3F51C4;
+  --violeta-escuro:#6548CC; /* violeta for text/marks on light: 5.24:1 on lavanda */
   /* lights */
   --calcario:#F0EDE5;
   --papel:#F7F4EE;
@@ -52,7 +53,9 @@
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+/* In-page anchors land below the fixed header */
+[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 body{margin:0;background:var(--calcario);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip;font-feature-settings:"kern"}
 body.menu-open{overflow:hidden}
 a{color:inherit;text-decoration:none}
@@ -204,14 +207,15 @@ h3{font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.3;margin-
 .product-card::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--tone);border-radius:var(--raio-m) var(--raio-m) 0 0;transform:scaleX(.28);transform-origin:left;transition:transform .5s var(--ease-out)}
 .product-card:hover,.product-card:focus-within{box-shadow:0 26px 44px -34px rgba(27,33,80,.5)}
 .product-card:hover::after,.product-card:focus-within::after{transform:scaleX(1)}
-.tone-petroleo{--tone:var(--petroleo)}
-.tone-indigo{--tone:var(--indigo)}
-.tone-iris{--tone:var(--iris)}
-.tone-violeta{--tone:var(--violeta)}
-.product-name{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.4;color:var(--tinta);margin-bottom:40px}
+/* --tone: decorative mark (fios, dots, icons). --tone-ink: same hue, AA as text on light. */
+.tone-petroleo{--tone:var(--petroleo);--tone-ink:var(--petroleo)}
+.tone-indigo{--tone:var(--indigo);--tone-ink:var(--indigo)}
+.tone-iris{--tone:var(--iris);--tone-ink:var(--iris-escuro)}
+.tone-violeta{--tone:var(--violeta);--tone-ink:var(--violeta-escuro)}
+.product-name{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.4;color:var(--tinta);margin-bottom:32px}
 .product-icon{width:22px;height:22px;fill:none;stroke:var(--tone,var(--petroleo));stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .product-card h3{margin-bottom:8px;font-size:20px}
-.product-card>p{color:var(--secundario);font-size:15px;line-height:1.6;min-height:3.2em;margin-bottom:24px}
+.card-phrase{color:var(--secundario);font-size:15px;line-height:1.6;margin-bottom:24px}
 
 /* Expand / collapse (generic) */
 .expand-toggle{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:44px;padding:12px 0 0;background:transparent;border:0;border-top:1px solid var(--fio);font-size:14px;font-weight:600;text-align:left}
@@ -221,10 +225,35 @@ h3{font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.3;margin-
 .expand-panel{animation:panel-in .35s var(--ease)}
 @keyframes panel-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .product-card .expand-panel{padding-top:18px}
-.product-card .expand-panel p{font-size:15px;line-height:1.6;color:var(--secundario);margin-bottom:14px}
-.product-card .expand-panel .reduces{color:var(--tinta);font-weight:600;font-size:14px;line-height:1.5}
-.product-card .expand-panel .reduces span{color:var(--secundario);font-weight:500}
 .product-card .text-link{font-size:14px;padding:6px 0}
+
+/* Journey: the four layers up to AI. One hairline runs across the cards,
+   segment by segment in each product's tone, with the layer tag on it. */
+.section-head{margin-bottom:96px}
+.section-head .section-title{margin-bottom:28px}
+.section-head .lead{max-width:34em}
+.journey-cards{list-style:none;margin:0;padding:0;row-gap:88px}
+.product-card .layer-tag{position:absolute;left:0;right:-16px;bottom:100%;margin:0 0 18px;padding-top:16px;font-size:12px;font-weight:600;letter-spacing:.14em;line-height:1.4;text-transform:uppercase;color:var(--secundario);font-variant-numeric:tabular-nums}
+.product-card .layer-tag::before{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:var(--tone);opacity:.55}
+.product-card .layer-tag::after{content:"";position:absolute;left:0;top:0;width:7px;height:7px;border-radius:50%;background:var(--tone)}
+.journey-cards>li:last-child .layer-tag{right:0}
+.layer-tag{font-size:12px;font-weight:600;letter-spacing:.14em;line-height:1.4;text-transform:uppercase;color:var(--secundario);font-variant-numeric:tabular-nums}
+.layer-num{color:var(--tone-ink);font-weight:700}
+.card-meta{margin:0 0 4px;padding:6px 0 14px;border-top:1px solid var(--fio)}
+.card-meta>div{padding-top:14px}
+.card-meta dt{font-size:12px;font-weight:600;letter-spacing:.14em;line-height:1.4;text-transform:uppercase;color:var(--secundario);margin-bottom:4px}
+.card-meta dd{margin:0;font-size:15px;font-weight:500;line-height:1.5;color:var(--tinta)}
+.card-more{margin:0 0 10px;padding-top:0;border-top:0}
+.card-more>div:first-child{padding-top:4px}
+.card-more dd{font-weight:400;color:var(--secundario)}
+.card-more>div:last-child dd{font-weight:500;color:var(--tinta)}
+@media(min-width:1241px){
+  /* keep the four cards aligned row by row */
+  .journey-cards h3{min-height:2.6em}
+  .card-phrase{min-height:4.8em}
+  .card-meta:not(.card-more)>div:first-child dd{min-height:3em}
+  .card-meta:not(.card-more)>div:last-child dd{min-height:4.5em}
+}
 .detail-toggle{width:auto;margin-top:32px;padding:10px 0;border-top:0;border-bottom:1px solid var(--fio-forte);gap:24px;font-size:15px}
 
 /* 4. The proof: indigo block, the most vivid moment */
@@ -287,17 +316,51 @@ h3{font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.3;margin-
 .cta-image h2{font-size:clamp(36px,4.4vw,64px);letter-spacing:-.045em;line-height:1.04}
 
 /* Products page ----------------------------------------------------------- */
-.product-detail{--tone:var(--petroleo);display:grid;grid-template-columns:5fr 6fr;gap:9%;align-items:center;padding:128px var(--pad-x);background:var(--calcario);border-top:1px solid var(--fio)}
-.page-hero+.product-detail{border-top:0}
-#alt1{--tone:var(--indigo);background:var(--lavanda);grid-template-columns:6fr 5fr}
-#alt1>div:first-child{order:2}
-#altharness{--tone:var(--iris);background:var(--papel)}
-#altcrew{--tone:var(--violeta);grid-template-columns:6fr 5fr}
-#altcrew>div:first-child{order:2}
+.product-detail{--tone:var(--petroleo);display:grid;grid-template-columns:5fr 6fr;column-gap:9%;align-items:start;grid-template-areas:"intro visual" "spec spec" "how how" "more more";padding:128px var(--pad-x);background:var(--calcario);border-top:1px solid var(--fio)}
+.page-hero+.product-detail,.journey-index+.product-detail{border-top:0}
+#alt1{background:var(--lavanda);grid-template-columns:6fr 5fr;grid-template-areas:"visual intro" "spec spec" "how how" "more more"}
+#altharness{background:var(--papel)}
+#altcrew{grid-template-columns:6fr 5fr;grid-template-areas:"visual intro" "spec spec" "how how" "more more"}
+.detail-intro{grid-area:intro;align-self:center}
+.detail-visual{grid-area:visual;align-self:center}
+.detail-more{grid-area:more;margin-top:36px}
+.detail-more .detail-toggle{margin-top:0}
+.detail-more .product-facts{max-width:820px}
 .product-detail h2{margin:18px 0 22px}
-.product-detail .product-name{display:inline-flex;align-items:center;gap:12px;margin:0}
-.product-detail .product-name::before{content:"";width:28px;height:2px;background:var(--tone)}
+.product-detail .product-name{display:block;margin:0}
+.product-detail .product-name::before{content:"";display:inline-block;vertical-align:middle;width:28px;height:2px;margin:-2px 12px 0 0;background:var(--tone)}
 .product-detail .lead{max-width:30em}
+
+/* Product sheet: four facts in one row of hairline columns */
+.spec{grid-area:spec;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:88px 0 0;border-top:1px solid var(--fio-forte)}
+.spec::before,.how::before{content:"";position:absolute;left:0;top:-1px;width:72px;height:1px;background:var(--tone)}
+.spec>div{padding:24px 32px 4px 0}
+.spec>div+div{padding-left:32px;border-left:1px solid var(--fio)}
+.spec dt,.how-title{font-size:12px;font-weight:600;letter-spacing:.14em;line-height:1.4;text-transform:uppercase;color:var(--secundario);margin:0 0 10px}
+.spec dd{margin:0;font-size:16px;font-weight:400;line-height:1.6;color:var(--tinta);text-wrap:pretty}
+.spec>div:last-child dd{font-weight:500}
+/* How it works: title in the first column, three numbered steps aligned to the sheet */
+.how{grid-area:how;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--fio-forte)}
+.how-title{padding:24px 32px 0 0;letter-spacing:.14em}
+.steps{grid-column:2/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.steps li{padding:24px 32px 0;border-left:1px solid var(--fio)}
+.step-num{display:block;margin-bottom:8px;font-size:13px;font-weight:700;letter-spacing:.08em;line-height:1.4;color:var(--tone-ink);font-variant-numeric:tabular-nums}
+.steps p{margin:0;font-size:15px;line-height:1.6;color:var(--secundario);text-wrap:pretty}
+
+/* Journey index under the page hero: the four layers as anchors */
+.journey-index{position:relative;z-index:1;margin:-104px var(--pad-x) 0;background:var(--papel);border-radius:var(--raio-m);box-shadow:0 30px 60px -44px rgba(14,26,36,.6)}
+.journey-index ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.journey-index li{position:relative}
+.journey-index li::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--tone);transform:scaleX(.28);transform-origin:left;transition:transform .5s var(--ease-out)}
+.journey-index li:first-child::before{border-top-left-radius:var(--raio-m)}
+.journey-index li:last-child::before{border-top-right-radius:var(--raio-m)}
+.journey-index li:hover::before,.journey-index li:focus-within::before{transform:scaleX(1)}
+.journey-index li+li{border-left:1px solid var(--fio)}
+.journey-index a{display:flex;flex-direction:column;height:100%;padding:30px 28px 28px;border-radius:var(--raio-m)}
+.journey-index .layer-tag{margin-bottom:22px}
+.journey-name{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.4;color:var(--tinta);margin-bottom:6px}
+.journey-title{font-size:17px;font-weight:500;letter-spacing:-.015em;line-height:1.35;color:var(--tinta);text-wrap:balance}
+.journey-index a:hover .journey-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .product-facts{margin:24px 0 0;border-top:1px solid var(--fio)}
 .product-facts>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--fio)}
 .product-facts dt{font-size:14px;font-weight:600;line-height:1.6}
@@ -393,7 +456,7 @@ dialog p:last-child{margin-bottom:0}
 /* Responsive -------------------------------------------------------------- */
 @media(max-width:1240px){
   .product-cards{grid-template-columns:1fr 1fr}
-  .product-card>p{min-height:0}
+  .journey-cards>li:nth-child(2n) .layer-tag{right:0}
 }
 @media(max-width:1180px){
   .hero{grid-template-columns:1fr;gap:64px;min-height:0;padding-bottom:112px}
@@ -413,7 +476,6 @@ dialog p:last-child{margin-bottom:0}
 }
 @media(max-width:900px){
   :root{--header-h:72px;--pad-x:6%}
-  html{scroll-padding-top:88px}
   .brand img{height:26px}
   .desktop-nav{display:none}
   .button-header{margin-left:auto}
@@ -440,8 +502,22 @@ dialog p:last-child{margin-bottom:0}
   .section-title{margin-bottom:44px}
   .card-row{grid-template-columns:1fr}
   .plain-card,.plain-card+.plain-card{padding:26px 0;border-left:0;border-bottom:1px solid var(--fio)}
-  .faq-section,.story,.product-detail,#alt1,#altcrew{grid-template-columns:1fr;gap:40px}
-  #alt1>div:first-child,#altcrew>div:first-child{order:0}
+  .faq-section,.story{grid-template-columns:1fr;gap:40px}
+  .product-detail,#alt1,#altcrew{grid-template-columns:1fr;grid-template-areas:"intro" "spec" "how" "more" "visual"}
+  .detail-visual{margin-top:56px}
+  .spec{grid-template-columns:1fr 1fr;margin-top:48px}
+  .spec>div:nth-child(odd){padding-left:0;border-left:0}
+  .spec>div:nth-child(n+3){border-top:1px solid var(--fio);margin-top:20px}
+  .how{grid-template-columns:1fr;margin-top:40px}
+  .steps{grid-column:auto}
+  .steps li:first-child{border-left:0;padding-left:0}
+  .journey-index{margin-top:-80px}
+  .journey-index ol{grid-template-columns:1fr 1fr}
+  .journey-index li:nth-child(3){border-left:0}
+  .journey-index li:nth-child(n+3){border-top:1px solid var(--fio)}
+  .journey-index li:nth-child(n+3)::before{display:none}
+  .journey-index li:nth-child(2)::before{border-top-right-radius:var(--raio-m)}
+  .journey-index li:nth-child(3)::before{border-top-left-radius:0}
   .split-media,.split-media.reverse{grid-template-columns:1fr;gap:48px}
   .split-media .media-portrait{aspect-ratio:4/3}
   .split-media.reverse .media{order:-1}
@@ -456,10 +532,30 @@ dialog p:last-child{margin-bottom:0}
   .story-body p{font-size:17px}
   .hero-actions{gap:22px}
   .product-cards,.method-grid,.team-grid,.team-grid.founders{grid-template-columns:1fr}
+  .journey-cards{row-gap:80px}
+  .journey-cards .layer-tag{right:0}
+  .section-head{margin-bottom:84px}
   .calculator{grid-template-columns:1fr}
   .calc-result{grid-template-columns:1fr}
   .calc-result>div+div{padding-left:0;padding-top:20px;border-left:0;border-top:1px solid var(--fio-claro)}
   .product-facts>div{grid-template-columns:1fr;gap:4px}
+  .spec{grid-template-columns:1fr}
+  .spec>div,.spec>div+div{padding:18px 0 16px;border-left:0}
+  .spec>div:nth-child(n+2){border-top:1px solid var(--fio);margin-top:0}
+  .how-title{padding-top:20px;margin-bottom:4px}
+  .steps{grid-template-columns:1fr}
+  .steps li,.steps li:first-child{display:grid;grid-template-columns:36px 1fr;padding:14px 0;border-left:0}
+  .steps li+li{border-top:1px solid var(--fio)}
+  .step-num{margin:0;line-height:1.6}
+  .journey-index ol{grid-template-columns:1fr}
+  .journey-index li+li{border-left:0;border-top:1px solid var(--fio)}
+  .journey-index li::before{display:none}
+  .journey-index li{border-left:2px solid var(--tone)!important}
+  .journey-index li:first-child{border-top-left-radius:var(--raio-m)}
+  .journey-index a{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:4px 14px;padding:16px 18px}
+  .journey-index .layer-tag{margin:0}
+  .journey-name{margin:0;justify-self:end}
+  .journey-title{grid-column:1/-1;font-size:16px}
   .portrait,.founders .portrait{aspect-ratio:1}
   .media-wide{aspect-ratio:4/3}
   .item-list li{grid-template-columns:48px 1fr}
