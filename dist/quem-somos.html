@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#303F4A">
+  <meta name="theme-color" content="#0E1A24">
   <title>Quem somos — Altamira Brasil</title>
   <meta name="description" content="A Altamira nasceu dentro do mercado financeiro, de quem viu de perto o custo de um backoffice manual.">
   <meta name="robots" content="noindex,nofollow">
   <link rel="canonical" href="https://altamirabrasil.com/quem-somos">
   <link rel="icon" href="/assets/brand/alt-slate.png">
-  <link rel="preload" href="/assets/manrope-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
-<body>
+<body class="has-dark-hero">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"></a>
+    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img class="logo-dark" src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"><img class="logo-light" src="/assets/brand/altamira-limestone.svg" alt="" width="173" height="36"></a>
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="/produtos">Produtos</a><a href="/quem-somos" aria-current="page">Quem somos</a><a href="/time">Time</a>
     </nav>
-    <a class="button button-dark button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+    <a class="button button-primary button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
     <nav id="mobile-menu" class="mobile-nav" aria-label="Navegação móvel" hidden>
       <a href="/produtos">Produtos</a><a href="/quem-somos" aria-current="page">Quem somos</a><a href="/time">Time</a><a class="booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
@@ -36,7 +37,10 @@
 
     <div class="media-band">
       <div class="media media-wide reveal">
-        <img src="/assets/img/about.jpg" alt="Escritório de arquitetura sóbria" width="1800" height="771" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/about-900.webp 900w, /assets/img/about-1600.webp 1600w" sizes="(max-width:900px) 88vw, 90vw">
+          <img src="/assets/img/about-1600.jpg" srcset="/assets/img/about-900.jpg 900w, /assets/img/about-1600.jpg 1600w" sizes="(max-width:900px) 88vw, 90vw" alt="Escritório de arquitetura sóbria" width="1600" height="1061" loading="eager" decoding="async">
+        </picture>
       </div>
     </div>
 
@@ -50,7 +54,7 @@
       </div>
     </section>
 
-    <section class="section section-tint">
+    <section class="section section-about-work">
       <div class="section-label"><span>COMO TRABALHAMOS</span></div>
       <div class="card-row reveal">
         <article class="plain-card"><h3>Medimos antes de prometer</h3><p>Comparamos o resultado com um ponto de partida real.</p></article>
@@ -63,7 +67,7 @@
       <p class="eyebrow">VAMOS CONVERSAR</p>
       <h2>Nos mostre a rotina que mais consome tempo no seu backoffice.</h2>
       <p class="lead">Em 30 minutos, mostramos onde a tecnologia corta custo, e onde não vale a pena usar.</p>
-      <a class="button button-light booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      <a class="button button-primary booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     </section>
   </main>
 

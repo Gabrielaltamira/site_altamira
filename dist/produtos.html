@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#303F4A">
+  <meta name="theme-color" content="#0E1A24">
   <title>Produtos — Altamira Brasil</title>
   <meta name="description" content="ALTCLEAN, ALT1, ALTHARNESS e ALTCREW: dados, sistemas, modelos e agentes de IA para reduzir o custo do backoffice de gestoras, family offices e consultorias.">
   <meta name="robots" content="noindex,nofollow">
   <link rel="canonical" href="https://altamirabrasil.com/produtos">
   <link rel="icon" href="/assets/brand/alt-slate.png">
-  <link rel="preload" href="/assets/manrope-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
-<body>
+<body class="has-dark-hero">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"></a>
+    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img class="logo-dark" src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"><img class="logo-light" src="/assets/brand/altamira-limestone.svg" alt="" width="173" height="36"></a>
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="/produtos" aria-current="page">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a>
     </nav>
-    <a class="button button-dark button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+    <a class="button button-primary button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
     <nav id="mobile-menu" class="mobile-nav" aria-label="Navegação móvel" hidden>
       <a href="/produtos" aria-current="page">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a><a class="booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
@@ -29,6 +30,12 @@
 
   <main id="conteudo">
     <section class="page-hero">
+      <div class="media media-bg" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/hero-desk-1000.webp 1000w, /assets/img/hero-desk-2000.webp 2000w" sizes="100vw">
+          <img src="/assets/img/hero-desk-2000.jpg" srcset="/assets/img/hero-desk-1000.jpg 1000w, /assets/img/hero-desk-2000.jpg 2000w" sizes="100vw" alt="" width="2000" height="1333" loading="eager" decoding="async">
+        </picture>
+      </div>
       <p class="eyebrow">PRODUTOS</p>
       <h1>Quatro produtos. Uma promessa: menos trabalho manual.</h1>
       <p class="lead">Comece pelo que mais pesa. Escale só o que provar resultado.</p>
@@ -149,7 +156,7 @@
       <p class="eyebrow">SEU PRÓXIMO PASSO</p>
       <h2>Não sabe por onde começar? Nós medimos para você.</h2>
       <p class="lead">Diagnóstico de 30 minutos para encontrar o ponto de partida com maior retorno.</p>
-      <a class="button button-light booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      <a class="button button-primary booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     </section>
   </main>
 
