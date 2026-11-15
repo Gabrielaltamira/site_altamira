@@ -19,31 +19,8 @@
     set(key, value) { try { window.localStorage.setItem(key, value); } catch (error) { /* storage unavailable */ } },
   };
 
-  // Hero reconciliation desk: one calm pass every cycle. Base CSS is the final state,
-  // so without JS, with reduced motion or when paused the desk is shown complete.
-  const desk = $('.desk');
-  const CYCLE = 8200;
-  const LIVE_FOR = 7200;
-  let deskTimers = [];
-  const stopDesk = () => {
-    deskTimers.forEach(clearTimeout);
-    deskTimers = [];
-  };
-  const runDesk = () => {
-    if (!desk) return;
-    stopDesk();
-    desk.classList.remove('is-live');
-    void desk.offsetWidth; // restart transitions from the hidden state
-    desk.classList.add('is-live');
-    deskTimers.push(setTimeout(() => desk.classList.remove('is-live'), LIVE_FOR));
-    deskTimers.push(setTimeout(runDesk, CYCLE));
-  };
-  const startDesk = () => {
-    if (!desk || reducedMotion.matches || document.body.classList.contains('motion-paused')) return;
-    desk.classList.add('is-armed');
-    deskTimers.push(setTimeout(runDesk, 500));
-  };
-
+  // Motion toggle. The preference is kept in localStorage; the hero field
+  // (hero-field.js) follows the body.motion-paused class.
   const motionButton = $('#motion-toggle');
   if (motionButton) {
     let paused = false;
@@ -58,20 +35,8 @@
     motionButton.addEventListener('click', () => {
       applyMotion(!paused);
       storage.set('altamira-motion', paused ? 'paused' : 'running');
-      if (paused) { stopDesk(); if (desk) desk.classList.remove('is-live'); }
-      else startDesk();
     });
   }
-  startDesk();
-  reducedMotion.addEventListener('change', (event) => {
-    if (event.matches) { stopDesk(); if (desk) desk.classList.remove('is-armed', 'is-live'); }
-  });
-  // Do not run the desk while the tab is hidden.
-  document.addEventListener('visibilitychange', () => {
-    if (!desk || !desk.classList.contains('is-armed')) return;
-    if (document.hidden) stopDesk();
-    else if (!document.body.classList.contains('motion-paused')) runDesk();
-  });
 
   // One-time reveals. Grids reveal their children in sequence (up to 6).
   $$('.product-cards, .method-grid, .card-row, .team-grid, .item-list').forEach((group) => {
