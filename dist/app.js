@@ -53,6 +53,33 @@
   });
   window.matchMedia('(min-width: 901px)').addEventListener('change', (event) => { if (event.matches) setMenu(false); });
 
+  // Cabeçalho: leve transparência com desfoque depois de rolar.
+  const header = $('.site-header');
+  if (header) {
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  // Expandir/recolher genérico: <button data-expand aria-expanded aria-controls="id"> controla o painel [hidden].
+  $$('[data-expand]').forEach((button) => {
+    const panel = document.getElementById(button.getAttribute('aria-controls'));
+    if (!panel) return;
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      panel.hidden = !open;
+    });
+  });
+
+  // Se uma foto não carregar, fica só o fundo escuro com a retícula.
+  $$('.media img').forEach((img) => {
+    const fail = () => img.classList.add('img-missing');
+    if (img.complete && img.naturalWidth === 0) fail();
+    else img.addEventListener('error', fail);
+    img.addEventListener('load', () => img.classList.remove('img-missing'));
+  });
+
   const calculator = $('#calculator');
   if (calculator) {
     const number = (id) => Math.max(0, Number($(id).value) || 0);

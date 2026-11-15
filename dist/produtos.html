@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#303F4A">
   <title>Produtos — Altamira Brasil</title>
-  <meta name="description" content="ALTCLEAN, ALT1, ALTHARNESS e ALTCREW: dados, sistemas, modelos e agentes de IA para reduzir o custo de operar importadoras e tradings.">
+  <meta name="description" content="ALTCLEAN, ALT1, ALTHARNESS e ALTCREW: dados, sistemas, modelos e agentes de IA para reduzir o custo do backoffice de gestoras, family offices e consultorias.">
   <meta name="robots" content="noindex,nofollow">
   <link rel="canonical" href="https://altamirabrasil.com/produtos">
   <link rel="icon" href="/assets/brand/alt-slate.png">
@@ -20,41 +20,44 @@
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="/produtos" aria-current="page">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a>
     </nav>
-    <a class="button button-dark button-header booking-link" href="/#agendar">Marcar conversa <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+    <a class="button button-dark button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
     <nav id="mobile-menu" class="mobile-nav" aria-label="Navegação móvel" hidden>
-      <a href="/produtos" aria-current="page">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a><a class="booking-link" href="/#agendar">Marcar conversa <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      <a href="/produtos" aria-current="page">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a><a class="booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     </nav>
   </header>
 
   <main id="conteudo">
     <section class="page-hero">
       <p class="eyebrow">PRODUTOS</p>
-      <h1>Quatro produtos. Um objetivo: reduzir o custo de operar.</h1>
-      <p class="lead">Cada um ataca uma parte da conta. Podem ser contratados em fases, a partir do que o mapeamento da sua operação mostrar.</p>
+      <h1>Quatro produtos. Uma promessa: menos trabalho manual.</h1>
+      <p class="lead">Comece pelo que mais pesa. Escale só o que provar resultado.</p>
     </section>
 
     <section class="product-detail" id="altclean">
       <div>
         <span class="product-name">ALTCLEAN</span>
         <h2>Primeiro, dados em que se pode confiar.</h2>
-        <p class="lead">Mapeamos os processos internos e estruturamos e organizamos os dados da empresa, deixando-os prontos para sistemas e para o treinamento de modelos de IA.</p>
-        <dl class="product-facts">
-          <div><dt>Custo que reduz</dt><dd>Horas reunindo e conferindo informação. Retrabalho causado por dados divergentes.</dd></div>
-          <div><dt>O que você recebe</dt><dd>Mapa dos processos, localização das perdas e uma base de dados organizada por operação.</dd></div>
-        </dl>
+        <p class="lead">Posições, extratos e cadastros de todas as fontes, organizados em uma só base.</p>
+        <button class="expand-toggle detail-toggle" type="button" data-expand aria-expanded="false" aria-controls="facts-altclean">Ver detalhes <span class="expand-icon" aria-hidden="true">+</span></button>
+        <div class="expand-panel" id="facts-altclean" hidden>
+          <dl class="product-facts">
+            <div><dt>Custo que reduz</dt><dd>Horas baixando arquivos e conferindo posições. Retrabalho causado por dados divergentes entre fontes.</dd></div>
+            <div><dt>O que você recebe</dt><dd>Mapa das rotinas, localização das perdas e uma base de dados organizada por carteira, fundo ou cliente.</dd></div>
+          </dl>
+        </div>
       </div>
       <div>
         <div class="mock">
-          <div class="mock-top"><span>Base por operação</span><span>Exemplo</span></div>
+          <div class="mock-top"><span>Base por carteira</span><span>Exemplo</span></div>
           <div class="mock-body">
             <span class="mock-caption">Como o dado chega</span>
-            <div class="mock-row"><span>inv_026_final_v3.pdf</span><b>E-mail</b></div>
-            <div class="mock-row"><span>Custos IM26 revisado.xlsx</span><b>Planilha</b></div>
+            <div class="mock-row"><span>extrato_custodia_out26.pdf</span><b>E-mail</b></div>
+            <div class="mock-row"><span>Posições família A v4.xlsx</span><b>Planilha</b></div>
             <span class="mock-arrow" aria-hidden="true">↓</span>
             <span class="mock-caption">Como fica organizado</span>
-            <div class="mock-row"><span>Operação</span><b>IM-026</b></div>
-            <div class="mock-row"><span>Invoice e custos</span><b>Vinculados à operação</b></div>
+            <div class="mock-row"><span>Carteira</span><b>Família A · consolidada</b></div>
+            <div class="mock-row"><span>Posições e movimentações</span><b>Conciliadas por instituição</b></div>
           </div>
         </div>
         <p class="illustrative">Exemplo ilustrativo, com dados fictícios.</p>
@@ -64,21 +67,24 @@
     <section class="product-detail" id="alt1">
       <div>
         <span class="product-name">ALT1</span>
-        <h2>Sistemas feitos para a sua operação.</h2>
-        <p class="lead">Criamos softwares altamente personalizados para o que o ERP e as planilhas não resolvem, conectados às ferramentas que a sua equipe já usa.</p>
-        <dl class="product-facts">
-          <div><dt>Custo que reduz</dt><dd>Trabalho manual entre sistemas, controles paralelos em planilhas e digitação repetida.</dd></div>
-          <div><dt>O que você recebe</dt><dd>Um sistema próprio, desenhado para o seu fluxo, com usuários, permissões e histórico de ações.</dd></div>
-        </dl>
+        <h2>Sistemas feitos para o seu backoffice.</h2>
+        <p class="lead">Software próprio para o que o sistema de carteira e as planilhas não resolvem.</p>
+        <button class="expand-toggle detail-toggle" type="button" data-expand aria-expanded="false" aria-controls="facts-alt1">Ver detalhes <span class="expand-icon" aria-hidden="true">+</span></button>
+        <div class="expand-panel" id="facts-alt1" hidden>
+          <dl class="product-facts">
+            <div><dt>Custo que reduz</dt><dd>Trabalho manual entre sistemas, controles paralelos em planilhas e boletas digitadas mais de uma vez.</dd></div>
+            <div><dt>O que você recebe</dt><dd>Um sistema próprio, desenhado para o seu fluxo, com usuários, permissões e histórico de ações.</dd></div>
+          </dl>
+        </div>
       </div>
       <div>
         <div class="mock">
-          <div class="mock-top"><span>Operações em andamento</span><span>Exemplo</span></div>
+          <div class="mock-top"><span>Rotinas do dia</span><span>Exemplo</span></div>
           <div class="mock-body">
-            <div class="mock-row"><span>IM-026 · Pré-embarque</span><b>Aguardando invoice</b></div>
-            <div class="mock-row flag"><span>IM-027 · Desembaraço</span><b>Pendência de documento</b></div>
-            <div class="mock-row"><span>IM-028 · Transporte</span><b>No prazo</b></div>
-            <div class="mock-row"><span>IM-029 · Fechamento</span><b>Custos conciliados</b></div>
+            <div class="mock-row"><span>Conciliação · Fundo Alfa</span><b>Aguardando extrato</b></div>
+            <div class="mock-row flag"><span>Boletagem · Fundo Beta</span><b>Divergência de preço</b></div>
+            <div class="mock-row"><span>Cota · Fundo Gama</span><b>Batida com o administrador</b></div>
+            <div class="mock-row"><span>Relatório mensal · Família C</span><b>Enviado ao cliente</b></div>
           </div>
         </div>
         <p class="illustrative">Exemplo ilustrativo, com dados fictícios.</p>
@@ -88,22 +94,25 @@
     <section class="product-detail" id="altharness">
       <div>
         <span class="product-name">ALTHARNESS</span>
-        <h2>Modelos de IA que falam comércio exterior.</h2>
-        <p class="lead">Criamos modelos para o mercado de comércio exterior, treinados para os documentos e as rotinas da operação, como invoices, packing lists e conhecimentos de embarque.</p>
-        <dl class="product-facts">
-          <div><dt>Custo que reduz</dt><dd>Conferência documental manual e análises repetitivas que ocupam a equipe especializada.</dd></div>
-          <div><dt>O que você recebe</dt><dd>Leitura e comparação de documentos, com divergências apontadas e encaminhadas para revisão.</dd></div>
-        </dl>
+        <h2>Modelos de IA que falam mercado financeiro.</h2>
+        <p class="lead">IA preparada para extratos, notas de corretagem e regulamentos de fundos.</p>
+        <button class="expand-toggle detail-toggle" type="button" data-expand aria-expanded="false" aria-controls="facts-altharness">Ver detalhes <span class="expand-icon" aria-hidden="true">+</span></button>
+        <div class="expand-panel" id="facts-altharness" hidden>
+          <dl class="product-facts">
+            <div><dt>Custo que reduz</dt><dd>Conciliação e conferência manuais, e análises repetitivas que ocupam a equipe especializada.</dd></div>
+            <div><dt>O que você recebe</dt><dd>Leitura e comparação de documentos e posições, com divergências apontadas e encaminhadas para revisão.</dd></div>
+          </dl>
+        </div>
       </div>
       <div>
         <div class="mock">
-          <div class="mock-top"><span>Conferência documental</span><span>Exemplo</span></div>
+          <div class="mock-top"><span>Conciliação de posição</span><span>Exemplo</span></div>
           <div class="mock-body">
             <div class="mock-pair">
-              <div class="mock-doc"><small>Pedido PO-1048</small>Quantidade<b>480 un.</b></div>
-              <div class="mock-doc"><small>Invoice INV-026</small>Quantidade<b>460 un.</b></div>
+              <div class="mock-doc"><small>Sistema interno · ABCD3</small>Quantidade<b>12.500</b></div>
+              <div class="mock-doc"><small>Extrato do custodiante · ABCD3</small>Quantidade<b>12.000</b></div>
             </div>
-            <div class="mock-row flag"><span>Diferença de 20 unidades</span><b>Enviado para revisão</b></div>
+            <div class="mock-row flag"><span>Diferença de 500 ações</span><b>Enviado para revisão</b></div>
           </div>
         </div>
         <p class="illustrative">Exemplo ilustrativo, com dados fictícios.</p>
@@ -114,19 +123,22 @@
       <div>
         <span class="product-name">ALTCREW</span>
         <h2>Agentes de IA que são da sua empresa.</h2>
-        <p class="lead">Criamos o sistema para a própria empresa ter agentes de IA executando tarefas definidas, com limites claros do que cada um pode fazer.</p>
-        <dl class="product-facts">
-          <div><dt>Custo que reduz</dt><dd>A estrutura necessária para dar conta do volume. Sua empresa decide se absorve mais operações, realoca ou reduz a equipe.</dd></div>
-          <div><dt>O que você recebe</dt><dd>Agentes configurados para as suas tarefas, com permissões, registro do que foi feito e pontos de aprovação.</dd></div>
-        </dl>
+        <p class="lead">Agentes de IA executando rotinas, com limites e aprovação definidos por você.</p>
+        <button class="expand-toggle detail-toggle" type="button" data-expand aria-expanded="false" aria-controls="facts-altcrew">Ver detalhes <span class="expand-icon" aria-hidden="true">+</span></button>
+        <div class="expand-panel" id="facts-altcrew" hidden>
+          <dl class="product-facts">
+            <div><dt>Custo que reduz</dt><dd>A estrutura necessária para dar conta do volume. Sua empresa decide se absorve mais fundos e clientes, realoca ou reduz a equipe.</dd></div>
+            <div><dt>O que você recebe</dt><dd>Agentes configurados para as suas tarefas, com permissões, registro do que foi feito e pontos de aprovação.</dd></div>
+          </dl>
+        </div>
       </div>
       <div>
         <div class="mock">
           <div class="mock-top"><span>Agentes em operação</span><span>Exemplo</span></div>
           <div class="mock-body">
-            <div class="mock-row"><span>Agente de documentos</span><b>Conferindo invoices</b></div>
-            <div class="mock-row"><span>Agente de custos</span><b>Conciliando despesas</b></div>
-            <div class="mock-row flag"><span>Agente de pendências</span><b>Aguarda sua aprovação</b></div>
+            <div class="mock-row"><span>Agente de conciliação</span><b>Conferindo extratos</b></div>
+            <div class="mock-row"><span>Agente de relatórios</span><b>Montando a carta mensal</b></div>
+            <div class="mock-row flag"><span>Agente de enquadramento</span><b>Aguarda sua aprovação</b></div>
           </div>
         </div>
         <p class="illustrative">Exemplo ilustrativo, com dados fictícios.</p>
@@ -134,17 +146,17 @@
     </section>
 
     <section class="cta-section">
-      <p class="eyebrow">POR ONDE COMEÇAR</p>
-      <h2>Não sabe qual produto faz sentido? É para isso que serve a conversa.</h2>
-      <p class="lead">Em 30 minutos, vocês nos mostram um processo que consome tempo e apontamos o melhor ponto de partida.</p>
-      <a class="button button-light booking-link" href="/#agendar">Marcar conversa <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      <p class="eyebrow">SEU PRÓXIMO PASSO</p>
+      <h2>Não sabe por onde começar? Nós medimos para você.</h2>
+      <p class="lead">Diagnóstico de 30 minutos para encontrar o ponto de partida com maior retorno.</p>
+      <a class="button button-light booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"></a>
+    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img src="/assets/brand/altamira-limestone.svg" alt="" width="173" height="36"></a>
     <nav class="footer-nav" aria-label="Rodapé"><a href="/produtos">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a><button id="privacy-open" class="footer-link">Privacidade</button></nav>
-    <p>© <span id="current-year">2026</span> Altamira Brasil. Tecnologia para importadoras e tradings.</p>
+    <p>© <span id="current-year">2026</span> Altamira Brasil. Tecnologia para o backoffice do mercado financeiro.</p>
   </footer>
   <dialog id="privacy-dialog" aria-labelledby="privacy-title"><button class="dialog-close" aria-label="Fechar informações de privacidade">×</button><p class="eyebrow">PRIVACIDADE</p><h2 id="privacy-title">Você mantém o controle.</h2><p>A simulação de custo funciona no seu navegador. O que você digita não é enviado a nenhum servidor, e não usamos cookies de marketing.</p><p>Para marcar uma conversa, você é levado a um serviço externo de agenda, que recebe os dados informados no agendamento.</p><p>A hospedagem pode processar registros técnicos de acesso necessários ao funcionamento do site.</p></dialog>
 </body>

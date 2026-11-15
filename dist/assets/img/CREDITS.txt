@@ -1,0 +1,33 @@
+Image credits - Altamira Brasil
+All images: Unsplash License (https://unsplash.com/license) - free for commercial use, no attribution required.
+Resized to max 1800px, JPEG.
+
+hero-city.jpg
+  Glass office towers at night (Beijing CBD)
+  Source: https://unsplash.com/photos/black-and-white-city-buildings-during-night-time-cS0lVaoYyoc
+  Photographer: Henry Chen (@chentianlu)
+  License: Unsplash License
+
+backoffice.jpg
+  Desk with monitor showing charts, laptop, phone and printed reports (hand only, no faces)
+  Source: https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-computer-monitor-U4-I4oH4xlg
+  Photographer: Jakub Zerdzicki (@jakubzerdzicki)
+  License: Unsplash License
+
+trust.jpg
+  Raw concrete staircases and beams with light and shadow (Pudong, Shanghai)
+  Source: https://unsplash.com/photos/concrete-staircases-and-beams-create-an-architectural-design-uXmdRJFPjcs
+  Photographer: Declan Sun (@declansun)
+  License: Unsplash License
+
+cta-skyline.jpg
+  Sao Paulo skyline at golden hour
+  Source: https://unsplash.com/photos/aerial-photography-of-city-buildings-during-sunrise-6OMe9rp3v9c
+  Photographer: Draga Work (@draga)
+  License: Unsplash License
+
+about.jpg
+  Angular glass and metal building facade against the sky (low angle)
+  Source: https://unsplash.com/photos/low-angle-photography-of-building-ZCk3tFFaCzM
+  Photographer: Lianhao Qu (@lianhao)
+  License: Unsplash License
