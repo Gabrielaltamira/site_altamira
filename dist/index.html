@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#303F4A">
+  <meta name="theme-color" content="#0E1A24">
   <title>Altamira Brasil — Menos custo no backoffice. Mais tempo para gerar receita.</title>
   <meta name="description" content="Dados, automação e IA para o backoffice de gestoras, family offices e consultorias: menos trabalho manual, mais tempo para análise e relacionamento com clientes.">
   <meta name="robots" content="noindex,nofollow">
@@ -13,18 +13,19 @@
   <meta property="og:url" content="https://altamirabrasil.com/">
   <link rel="canonical" href="https://altamirabrasil.com/">
   <link rel="icon" href="/assets/brand/alt-slate.png">
-  <link rel="preload" href="/assets/manrope-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
-<body>
+<body class="has-dark-hero">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"></a>
+    <a class="brand" href="/" aria-label="Altamira Brasil, início"><img class="logo-dark" src="/assets/brand/altamira-slate.svg" alt="" width="173" height="36"><img class="logo-light" src="/assets/brand/altamira-limestone.svg" alt="" width="173" height="36"></a>
     <nav class="desktop-nav" aria-label="Navegação principal">
       <a href="/produtos">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a>
     </nav>
-    <a class="button button-dark button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+    <a class="button button-primary button-header booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
     <nav id="mobile-menu" class="mobile-nav" aria-label="Navegação móvel" hidden>
       <a href="/produtos">Produtos</a><a href="/quem-somos">Quem somos</a><a href="/time">Time</a><a class="booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
@@ -34,49 +35,89 @@
   <main id="conteudo">
     <section class="hero" aria-labelledby="hero-title">
       <div class="media media-bg hero-media" aria-hidden="true">
-        <img src="/assets/img/hero-city.jpg" alt="" width="1800" height="1200" fetchpriority="high">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/hero-desk-1000.webp 1000w, /assets/img/hero-desk-2000.webp 2000w" sizes="100vw">
+          <img src="/assets/img/hero-desk-2000.jpg" srcset="/assets/img/hero-desk-1000.jpg 1000w, /assets/img/hero-desk-2000.jpg 2000w" sizes="100vw" alt="" width="2000" height="1333" loading="eager" decoding="async">
+        </picture>
       </div>
       <div class="hero-content">
         <p class="eyebrow"><span class="signal-dot"></span> INFRAESTRUTURA DE IA PARA CONSULTORIAS, FAMILY OFFICES E GESTORAS DE FUNDOS DE INVESTIMENTOS</p>
         <h1 id="hero-title">Menos custo no backoffice. Mais tempo para gerar receita.</h1>
         <p class="hero-description">Automatizamos conciliação, boletagem, cota e relatórios com dados e IA. Sua equipe deixa o trabalho manual, e cada hora economizada é medida.</p>
         <div class="hero-actions">
-          <a class="button button-light booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+          <a class="button button-primary booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
           <a class="text-link light-link" href="/produtos">Conheça os produtos <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="hero-flow" role="img" aria-label="Diagrama: custodiantes, corretoras, extratos e planilhas entram na Altamira e saem como redução de custos, controle de riscos e ganho de escala.">
-        <svg viewBox="0 0 640 520" aria-hidden="true">
-          <g class="flow-lines">
-            <path d="M60 70 H190 Q215 70 215 95 V235 Q215 260 240 260 H320"/>
-            <path d="M60 190 H170 Q195 190 195 210 V240 Q195 260 215 260 H320"/>
-            <path d="M60 330 H170 Q195 330 195 310 V280 Q195 260 215 260 H320"/>
-            <path d="M60 450 H190 Q215 450 215 425 V285 Q215 260 240 260 H320"/>
-            <path d="M320 260 H400 Q425 260 425 235 V155 Q425 130 450 130 H580"/>
-            <path d="M320 260 H580"/>
-            <path d="M320 260 H400 Q425 260 425 285 V365 Q425 390 450 390 H580"/>
-          </g>
-          <g class="flow-pulses">
-            <path pathLength="100" d="M60 70 H190 Q215 70 215 95 V235 Q215 260 240 260 H320"/>
-            <path pathLength="100" style="animation-delay:-1.4s" d="M60 190 H170 Q195 190 195 210 V240 Q195 260 215 260 H320"/>
-            <path pathLength="100" style="animation-delay:-2.8s" d="M60 330 H170 Q195 330 195 310 V280 Q195 260 215 260 H320"/>
-            <path pathLength="100" style="animation-delay:-4.2s" d="M60 450 H190 Q215 450 215 425 V285 Q215 260 240 260 H320"/>
-            <path pathLength="100" style="animation-delay:-.7s" d="M320 260 H400 Q425 260 425 235 V155 Q425 130 450 130 H580"/>
-            <path pathLength="100" style="animation-delay:-2.1s" d="M320 260 H580"/>
-            <path pathLength="100" style="animation-delay:-3.5s" d="M320 260 H400 Q425 260 425 285 V365 Q425 390 450 390 H580"/>
-          </g>
-          <g class="flow-nodes">
-            <circle cx="215" cy="160" r="5"/><circle cx="195" cy="225" r="5"/><circle cx="195" cy="295" r="5"/><circle cx="215" cy="360" r="5"/><circle cx="425" cy="195" r="5"/><circle cx="425" cy="325" r="5"/>
-          </g>
-        </svg>
-        <span class="flow-chip flow-in" style="top:13.46%">Custodiantes</span>
-        <span class="flow-chip flow-in" style="top:36.54%">Corretoras</span>
-        <span class="flow-chip flow-in" style="top:63.46%">Extratos em PDF</span>
-        <span class="flow-chip flow-in" style="top:86.54%">Planilhas</span>
-        <span class="flow-core"><img src="/assets/brand/alt-slate.svg" alt=""></span>
-        <span class="flow-chip flow-out" style="top:25%">Redução de custos</span>
-        <span class="flow-chip flow-out" style="top:50%">Controle de riscos</span>
-        <span class="flow-chip flow-out" style="top:75%">Ganho de escala</span>
+      <div class="hero-flow desk" role="img" aria-label="Diagrama: custodiantes, corretoras, extratos e planilhas entram na Altamira e saem como redução de custos, controle de riscos e ganho de escala.">
+        <div class="desk-bar" aria-hidden="true">
+          <span class="desk-dots"><i></i><i></i><i></i></span>
+          <span class="desk-clock" data-n="18:42:06"></span>
+          <span class="desk-progress"><i></i></span>
+        </div>
+        <div class="desk-body">
+          <svg class="desk-wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <g class="wires-base">
+              <path d="M37 12.5 C44 12.5 42 50 47 50"/>
+              <path d="M37 37.5 C43 37.5 42 50 47 50"/>
+              <path d="M37 62.5 C43 62.5 42 50 47 50"/>
+              <path d="M37 87.5 C44 87.5 42 50 47 50"/>
+              <path d="M53 50 C58 50 56 16.67 63 16.67"/>
+              <path d="M53 50 H63"/>
+              <path d="M53 50 C58 50 56 83.33 63 83.33"/>
+            </g>
+            <g class="wires-live">
+              <path style="--i:0" pathLength="1" d="M37 12.5 C44 12.5 42 50 47 50"/>
+              <path style="--i:1" pathLength="1" d="M37 37.5 C43 37.5 42 50 47 50"/>
+              <path style="--i:2" pathLength="1" d="M37 62.5 C43 62.5 42 50 47 50"/>
+              <path style="--i:3" pathLength="1" d="M37 87.5 C44 87.5 42 50 47 50"/>
+              <path class="wire-out" style="--i:0" pathLength="1" d="M53 50 C58 50 56 16.67 63 16.67"/>
+              <path class="wire-out" style="--i:1" pathLength="1" d="M53 50 H63"/>
+              <path class="wire-out" style="--i:2" pathLength="1" d="M53 50 C58 50 56 83.33 63 83.33"/>
+            </g>
+          </svg>
+          <ul class="desk-sources">
+            <li style="--i:0">
+              <svg class="desk-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8.5 10 4l7 4.5M4.5 9v6M8.5 9v6M11.5 9v6M15.5 9v6M3 16.5h14"/></svg>
+              <span class="flow-chip flow-in">Custodiantes</span>
+              <span class="desk-val" data-n="4.812"></span>
+              <svg class="desk-check" viewBox="0 0 12 12" aria-hidden="true"><path pathLength="1" d="M2.5 6.2 5 8.6l4.5-5"/></svg>
+            </li>
+            <li style="--i:1">
+              <svg class="desk-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h11.5M12.5 4l3 3-3 3M16 13H4.5M7.5 10l-3 3 3 3"/></svg>
+              <span class="flow-chip flow-in">Corretoras</span>
+              <span class="desk-val" data-n="1.306"></span>
+              <svg class="desk-check" viewBox="0 0 12 12" aria-hidden="true"><path pathLength="1" d="M2.5 6.2 5 8.6l4.5-5"/></svg>
+            </li>
+            <li style="--i:2">
+              <svg class="desk-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h6.5L15.5 6.5V17.5H5ZM11.5 2.5v4h4M7.5 10h5.5M7.5 12.5h5.5M7.5 15h3.5"/></svg>
+              <span class="flow-chip flow-in">Extratos em PDF</span>
+              <span class="desk-val" data-n="248"></span>
+              <svg class="desk-check" viewBox="0 0 12 12" aria-hidden="true"><path pathLength="1" d="M2.5 6.2 5 8.6l4.5-5"/></svg>
+            </li>
+            <li style="--i:3">
+              <svg class="desk-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h14v12H3ZM3 8h14M3 12h14M8 4v12M12.5 4v12"/></svg>
+              <span class="flow-chip flow-in">Planilhas</span>
+              <span class="desk-val" data-n="37"></span>
+              <svg class="desk-check" viewBox="0 0 12 12" aria-hidden="true"><path pathLength="1" d="M2.5 6.2 5 8.6l4.5-5"/></svg>
+            </li>
+          </ul>
+          <span class="flow-core desk-core"><img src="/assets/brand/alt-limestone.svg" alt="" width="931" height="538"></span>
+          <ul class="desk-results">
+            <li style="--i:0">
+              <span class="flow-chip flow-out">Redução de custos</span>
+              <span class="desk-metric"><span class="desk-meter"><i></i></span><span class="desk-val" data-n="−41%"></span></span>
+            </li>
+            <li style="--i:1">
+              <span class="flow-chip flow-out">Controle de riscos</span>
+              <span class="desk-metric"><svg class="desk-spark" viewBox="0 0 80 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6 L9 9 L17 5 L25 11 L33 8 L41 12 L49 11 L57 14 L65 13 L73 15 L79 15"/></svg><span class="desk-val" data-n="0,2%"></span></span>
+            </li>
+            <li style="--i:2">
+              <span class="flow-chip flow-out">Ganho de escala</span>
+              <span class="desk-metric"><span class="desk-steps"><i></i><i></i><i></i><i></i><i></i></span><span class="desk-val" data-n="3,4×"></span></span>
+            </li>
+          </ul>
+        </div>
       </div>
       <button id="motion-toggle" class="motion-toggle" aria-pressed="false"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar movimento</span></button>
     </section>
@@ -87,10 +128,13 @@
       </ul>
     </div>
 
-    <section class="section dots-corner" aria-labelledby="problema-title">
+    <section class="section section-problem" aria-labelledby="problema-title">
       <div class="split-media">
         <div class="media media-portrait reveal">
-          <img src="/assets/img/backoffice.jpg" alt="Mesa de trabalho com telas de dados e planilhas" width="1440" height="1800" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/backoffice-800.webp 800w, /assets/img/backoffice-1200.webp 1200w" sizes="(max-width:900px) 88vw, 40vw">
+            <img src="/assets/img/backoffice-1200.jpg" srcset="/assets/img/backoffice-800.jpg 800w, /assets/img/backoffice-1200.jpg 1200w" sizes="(max-width:900px) 88vw, 40vw" alt="Mesa de trabalho com telas de dados e planilhas" width="1200" height="1500" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="split-text reveal">
           <p class="eyebrow kicker"><span class="signal-dot"></span> O CUSTO INVISÍVEL</p>
@@ -104,12 +148,12 @@
       </div>
     </section>
 
-    <section class="section section-tint dots-corner" id="produtos" aria-labelledby="produtos-title">
+    <section class="section section-solution" id="produtos" aria-labelledby="produtos-title">
       <div class="section-label"><span>A SOLUÇÃO</span></div>
       <h2 class="section-title reveal" id="produtos-title">Quatro produtos. Uma promessa: menos trabalho manual.</h2>
       <div class="product-cards reveal">
-        <article class="product-card">
-          <span class="product-name">ALTCLEAN</span>
+        <article class="product-card tone-petroleo">
+          <span class="product-name"><svg class="product-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16M8 4v16"/></svg>ALTCLEAN</span>
           <h3>Dados organizados</h3>
           <p>Uma única fonte da verdade para todas as posições.</p>
           <button class="expand-toggle" type="button" data-expand aria-expanded="false" aria-controls="card-altclean">Saiba mais <span class="expand-icon" aria-hidden="true">+</span></button>
@@ -119,8 +163,8 @@
             <a class="text-link" href="/produtos#altclean">Ver em detalhe <span aria-hidden="true">→</span></a>
           </div>
         </article>
-        <article class="product-card">
-          <span class="product-name">ALT1</span>
+        <article class="product-card tone-indigo">
+          <span class="product-name"><svg class="product-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4ZM4 9h16M8 13h5M8 16h8"/></svg>ALT1</span>
           <h3>Sistemas sob medida</h3>
           <p>O fim dos controles paralelos em planilha.</p>
           <button class="expand-toggle" type="button" data-expand aria-expanded="false" aria-controls="card-alt1">Saiba mais <span class="expand-icon" aria-hidden="true">+</span></button>
@@ -130,8 +174,8 @@
             <a class="text-link" href="/produtos#alt1">Ver em detalhe <span aria-hidden="true">→</span></a>
           </div>
         </article>
-        <article class="product-card">
-          <span class="product-name">ALTHARNESS</span>
+        <article class="product-card tone-iris">
+          <span class="product-name"><svg class="product-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8l4 4v12H5ZM13 4v4h4M8.5 12.5l2 2 4-4.5"/></svg>ALTHARNESS</span>
           <h3>IA para finanças</h3>
           <p>A IA confere. Sua equipe só revisa as exceções.</p>
           <button class="expand-toggle" type="button" data-expand aria-expanded="false" aria-controls="card-altharness">Saiba mais <span class="expand-icon" aria-hidden="true">+</span></button>
@@ -141,8 +185,8 @@
             <a class="text-link" href="/produtos#altharness">Ver em detalhe <span aria-hidden="true">→</span></a>
           </div>
         </article>
-        <article class="product-card">
-          <span class="product-name">ALTCREW</span>
+        <article class="product-card tone-violeta">
+          <span class="product-name"><svg class="product-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>ALTCREW</span>
           <h3>Agentes de IA</h3>
           <p>Rotinas que rodam sozinhas, com a sua aprovação.</p>
           <button class="expand-toggle" type="button" data-expand aria-expanded="false" aria-controls="card-altcrew">Saiba mais <span class="expand-icon" aria-hidden="true">+</span></button>
@@ -155,7 +199,7 @@
       </div>
     </section>
 
-    <section class="section section-dark" id="conta" aria-labelledby="conta-title">
+    <section class="section section-indigo" id="conta" aria-labelledby="conta-title">
       <div class="section-label"><span>A CONTA</span></div>
       <div class="calc-grid">
         <div class="reveal">
@@ -169,14 +213,14 @@
           <label>Custo por hora da equipe (R$)<input type="number" id="calc-cost" min="0" step="1" value="80" inputmode="numeric"></label>
           <div class="calc-result" role="status">
             <div><span>Horas liberadas por mês</span><strong id="calc-hours">110</strong></div>
-            <div><span>Valor das horas liberadas por mês</span><strong id="calc-money">R$ 8.800</strong></div>
+            <div class="calc-money"><span>Valor das horas liberadas por mês</span><strong id="calc-money">R$ 8.800</strong></div>
           </div>
           <p class="calc-note">Simulação ilustrativa. Nada do que você digita é enviado.</p>
         </form>
       </div>
     </section>
 
-    <section class="section" id="metodo" aria-labelledby="metodo-title">
+    <section class="section section-method" id="metodo" aria-labelledby="metodo-title">
       <div class="section-label"><span>NOSSO COMPROMISSO</span></div>
       <h2 class="section-title reveal" id="metodo-title">Prometemos o que medimos. Medimos o que entregamos.</h2>
       <ol class="method-grid reveal">
@@ -187,7 +231,7 @@
       </ol>
     </section>
 
-    <section class="section section-tint" aria-labelledby="confianca-title">
+    <section class="section section-trust" aria-labelledby="confianca-title">
       <div class="split-media reverse">
         <div class="split-text reveal">
           <p class="eyebrow kicker"><span class="signal-dot"></span> POR QUE A ALTAMIRA</p>
@@ -200,7 +244,10 @@
           <a class="text-link" href="/time">Conheça quem vai trabalhar com você <span aria-hidden="true">→</span></a>
         </div>
         <div class="media media-portrait reveal">
-          <img src="/assets/img/trust.jpg" alt="Detalhe arquitetônico minimalista em concreto e vidro" width="1440" height="1800" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/trust-700.webp 700w, /assets/img/trust-1000.webp 1000w" sizes="(max-width:900px) 88vw, 40vw">
+            <img src="/assets/img/trust-1000.jpg" srcset="/assets/img/trust-700.jpg 700w, /assets/img/trust-1000.jpg 1000w" sizes="(max-width:900px) 88vw, 40vw" alt="Detalhe arquitetônico minimalista em concreto e vidro" width="1000" height="1250" loading="lazy" decoding="async">
+          </picture>
         </div>
       </div>
     </section>
@@ -219,12 +266,15 @@
 
     <section class="cta-section cta-image" id="agendar" aria-labelledby="agendar-title">
       <div class="media media-bg" aria-hidden="true">
-        <img src="/assets/img/cta-skyline.jpg" alt="" width="1800" height="1013" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/cta-skyline-900.webp 900w, /assets/img/cta-skyline-1600.webp 1600w" sizes="100vw">
+          <img src="/assets/img/cta-skyline-1600.jpg" srcset="/assets/img/cta-skyline-900.jpg 900w, /assets/img/cta-skyline-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="1200" loading="lazy" decoding="async">
+        </picture>
       </div>
       <p class="eyebrow">SEU PRÓXIMO PASSO</p>
       <h2 id="agendar-title">Mostre uma rotina. Mostramos quanto ela custa e como cortar.</h2>
       <p class="lead">Diagnóstico de 30 minutos. Você sai sabendo onde está o maior custo do seu backoffice.</p>
-      <a class="button button-light booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      <a class="button button-primary booking-link" href="/#agendar">Agendar diagnóstico <svg class="arrow-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
     </section>
   </main>
 
