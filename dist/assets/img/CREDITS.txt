@@ -1,33 +1,43 @@
 Image credits - Altamira Brasil
-All images: Unsplash License (https://unsplash.com/license) - free for commercial use, no attribution required.
-Resized to max 1800px, JPEG.
 
-hero-city.jpg
-  Glass office towers at night (Beijing CBD)
-  Source: https://unsplash.com/photos/black-and-white-city-buildings-during-night-time-cS0lVaoYyoc
-  Photographer: Henry Chen (@chentianlu)
-  License: Unsplash License
+All photos are free for commercial use under the Unsplash License
+(https://unsplash.com/license) or the Pexels License (https://www.pexels.com/license/).
+No attribution required; credited here for the record.
 
-backoffice.jpg
+hero-desk-{2000,1000}.{webp,jpg}
+  Close-up of a Brazilian market terminal (B3 futures, order book), shallow depth of field
+  Source: https://www.pexels.com/photo/stock-program-on-a-screen-in-black-and-white-16594724/
+  Photographer: Romulo Queiroz (https://www.pexels.com/@romulo-queiroz-424988940/)
+  License: Pexels License
+
+backoffice-{1200,800}.{webp,jpg}
   Desk with monitor showing charts, laptop, phone and printed reports (hand only, no faces)
   Source: https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-computer-monitor-U4-I4oH4xlg
   Photographer: Jakub Zerdzicki (@jakubzerdzicki)
   License: Unsplash License
 
-trust.jpg
-  Raw concrete staircases and beams with light and shadow (Pudong, Shanghai)
-  Source: https://unsplash.com/photos/concrete-staircases-and-beams-create-an-architectural-design-uXmdRJFPjcs
-  Photographer: Declan Sun (@declansun)
+trust-{1000,700}.{webp,jpg}
+  Modernist concrete and glass towers, Sao Paulo
+  Source: https://unsplash.com/photos/LiIPyqbaU1A
+  Photographer: Vinicius Low (@vinilowraw)
   License: Unsplash License
 
-cta-skyline.jpg
+about-{1600,900}.{webp,jpg}
+  Modern office buildings illuminated at night
+  Source: https://unsplash.com/photos/vGHfAsnfZ74
+  Photographer: Bernd Dittrich (@hdbernd)
+  License: Unsplash License
+
+cta-skyline-{1600,900}.{webp,jpg}
   Sao Paulo skyline at golden hour
   Source: https://unsplash.com/photos/aerial-photography-of-city-buildings-during-sunrise-6OMe9rp3v9c
   Photographer: Draga Work (@draga)
   License: Unsplash License
 
-about.jpg
-  Angular glass and metal building facade against the sky (low angle)
-  Source: https://unsplash.com/photos/low-angle-photography-of-building-ZCk3tFFaCzM
-  Photographer: Lianhao Qu (@lianhao)
-  License: Unsplash License
+Processing (Python 3 + Pillow, run once; the result is committed):
+  - grayscale + autocontrast (1% cutoff), then a brand gradient map (duotone):
+      content photos: #0E1A24 (abismo) -> #22324C -> #8D97AE -> #EDEBE8 (calcario/lavanda)
+      hero:           #0E1A24 (abismo) -> #1A2148 (indigo) -> #3E4E9C -> #93A3F2 (iris highlights)
+  - hero: Gaussian blur 4.2 px (on the 2600 px source) before toning (third-party names on screen unreadable)
+  - crops: backoffice and trust to 4:5
+  - export: Lanczos resize, JPEG progressive q70-78 and WebP q60-72 (method 6)
