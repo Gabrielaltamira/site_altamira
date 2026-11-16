@@ -172,3 +172,18 @@ Permanece.
 - **`<title>` de produtos.html:** `Produtos — IA para o backoffice | Altamira Brasil`
 - **Meta description de produtos.html:** `Dados, plataforma, modelos e agentes de IA para o backoffice de gestoras, family offices e consultorias.`
 - **Não alterar:** Quem somos, Time, FAQ, simulação, "Nosso compromisso" e CTA da home. A única exceção é a frase do rodapé.
+
+---
+
+## 8. Ajuste de 17 nov. 2026: nem tudo é IA
+
+Decisão do dono: o site aponta para IA, mas não é inteiramente sobre IA.
+- **ALT1** passa a ser **"Uma plataforma feita para pessoas"**. A IA entra só onde o cliente quiser.
+- **ALTHARNESS** passa a ser **"Uma IA treinada com os dados da sua gestora"**, com a camada "IA treinada": um modelo próprio, treinado com dados de gestoras e fundos.
+- **ALTCREW** passa a ser **"Infraestrutura de IA B2A"**, com a camada "B2A": sistemas e modelos feitos não para humanos, mas para agentes de IA, a nova economia em que a Altamira acredita. O nome do produto continua ALTCREW.
+
+Os mockups de exemplo foram atualizados:
+- ALTHARNESS mostra uma pergunta e a resposta do modelo, com fonte.
+- ALTCREW mostra os acessos liberados para agentes, com aprovação humana no envio de boletas.
+
+O texto aplicado está em `dist/index.html` e `dist/produtos.html`.
